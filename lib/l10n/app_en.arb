@@ -1,0 +1,1304 @@
+{
+  "@@locale": "en",
+  "commonCancel": "Cancel",
+  "commonSave": "Save",
+  "commonDelete": "Delete",
+  "commonEdit": "Edit",
+  "commonClose": "Close",
+  "commonAdd": "Add",
+  "commonRemove": "Remove",
+  "commonYes": "Yes",
+  "commonNo": "No",
+  "commonOk": "OK",
+  "commonDone": "Done",
+  "commonError": "Error",
+  "commonRetry": "Retry",
+  "commonLoading": "Loading…",
+  "commonNever": "never",
+  "commonOn": "On",
+  "commonOff": "Off",
+  "commonConfirm": "Confirm",
+  "commonContinue": "Continue",
+  "commonBack": "Back",
+  "commonNext": "Next",
+  "commonSkip": "Skip",
+  "commonSearch": "Search",
+  "commonShare": "Share",
+  "commonOpen": "Open",
+  "commonRename": "Rename",
+  "commonRefresh": "Refresh",
+  "commonNotConfigured": "Not configured",
+  "commonStored": "Stored",
+  "commonNone": "None",
+  "navDashboard": "Dashboard",
+  "navHomes": "Homes",
+  "navSearch": "Search",
+  "navSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsAppearance": "Appearance",
+  "settingsThemeSystem": "System default",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "System default",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguagePortuguese": "Português (Portugal)",
+  "settingsCurrency": "Currency",
+  "settingsCurrencySubtitle": "Used for item values, dashboard totals and exports",
+  "settingsCurrencySelectTitle": "Select currency",
+  "settingsSectionData": "Data",
+  "settingsManageCategories": "Manage categories",
+  "settingsDatabase": "Database",
+  "settingsDatabaseLocal": "Local SQLite (Drift)",
+  "settingsDatabaseTables": "Local SQLite · {count} tables",
+  "@settingsDatabaseTables": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsExportExcel": "Export to Excel",
+  "settingsExportExcelSubtitle": "Export a home to a formatted .xlsx file",
+  "settingsScanQr": "Scan QR code",
+  "settingsScanQrSubtitle": "Open an item or room from its QR code",
+  "settingsSectionBackupSync": "Backup & sync",
+  "settingsBackupRestore": "Backup and restore",
+  "settingsBackupRestoreSubtitle": "Encrypted backups, restore and sync",
+  "settingsAutomaticBackups": "Automatic backups",
+  "settingsAutomaticBackupsSubtitle": "Background encrypted backups and key storage",
+  "settingsDriveSync": "Google Drive sync",
+  "settingsDriveSyncSubtitle": "Connect Drive to upload/restore backups",
+  "settingsSectionSecurity": "Security",
+  "settingsSecurity": "Security",
+  "settingsSecuritySubtitle": "App lock, PIN and biometric unlock",
+  "settingsSectionAppStatus": "App status",
+  "settingsAppVersion": "App version",
+  "settingsDatabaseSchema": "Database schema",
+  "settingsSchemaVersion": "Version {version}",
+  "@settingsSchemaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "Object"
+      }
+    }
+  },
+  "settingsBackupFormat": "Backup format",
+  "settingsBackupFormatVersion": "Version {version}",
+  "@settingsBackupFormatVersion": {
+    "placeholders": {
+      "version": {
+        "type": "Object"
+      }
+    }
+  },
+  "settingsSectionHelpAbout": "Help & about",
+  "settingsAbout": "About HomeVault",
+  "settingsAboutSubtitle": "Privacy summary and what HomeVault does",
+  "settingsHelpSupport": "Help & support",
+  "settingsHelpSupportSubtitle": "Setup, security and troubleshooting guides",
+  "settingsHelpDialogContent": "HomeVault ships with step-by-step guides in the project's docs/ folder:\n\n• Google Drive setup and OAuth\n• Privacy and security notes\n• Secure backup key and automation\n• Troubleshooting Drive sync\n• Release build, signing and device testing\n\nFor live Drive status, open Google Drive sync → Diagnostics.",
+  "settingsBackupSyncStatus": "Backup & sync status",
+  "settingsStatusAutomaticBackups": "Automatic backups",
+  "settingsStatusBackupKey": "Backup key",
+  "settingsStatusLastBackup": "Last automatic backup",
+  "settingsStatusLastSync": "Last automatic sync",
+  "conditionNew": "New",
+  "conditionGood": "Good",
+  "conditionUsed": "Used",
+  "conditionNeedsRepair": "Needs repair",
+  "conditionDamaged": "Damaged",
+  "conditionUnknown": "Unknown",
+  "fieldTypeText": "Text",
+  "fieldTypeLongText": "Long text",
+  "fieldTypeInteger": "Integer",
+  "fieldTypeDecimal": "Decimal",
+  "fieldTypeCurrency": "Currency",
+  "fieldTypeDate": "Date",
+  "fieldTypeBoolean": "Yes / No",
+  "fieldTypeSingleSelect": "Single select",
+  "fieldTypeMultiSelect": "Multi select",
+  "fieldTypeBarcode": "Barcode",
+  "fieldTypeUrl": "URL",
+  "fieldTypeDimensions": "Dimensions",
+  "fieldTypeWeight": "Weight",
+  "backupConfirmStoreKeyReason": "Confirm to store a backup key",
+  "backupPasswordTitle": "Backup password",
+  "backupStoreKeyMessage": "Enter the password used to encrypt your backups. HomeVault will store only an encrypted KEY (never the password) so automatic backups can run. Use the same password you use for manual backups and Drive sync.",
+  "backupKeyStoredSecurely": "Backup key stored securely.",
+  "backupCouldNotStoreKey": "Could not store the backup key.",
+  "backupConfirmRemoveStoredKeyReason": "Confirm to remove the stored backup key",
+  "backupRemoveStoredKeyTitle": "Remove stored backup key?",
+  "backupRemoveStoredKeyMessage": "Automatic and background backups will stop until you store a key again. Your existing backups and inventory are NOT deleted.",
+  "backupStoredKeyRemoved": "Stored backup key removed.",
+  "backupAutoSyncDriveFailedStatus": "Automatic Drive sync did not complete. Open Google Drive to sync manually.",
+  "backupRunningTestBackup": "Running test backup…",
+  "backupTestNotCreated": "Test backup not created: no usable key, or a backup is already running. Try again in a moment.",
+  "backupTestSkippedStatus": "Test backup skipped: no usable key or backup already running.",
+  "backupTestCreated": "Test backup created successfully.",
+  "backupTestFailed": "Test backup failed.",
+  "backupTestFailedStatus": "Test backup failed.",
+  "backupConfirmCreateReason": "Confirm to create a backup",
+  "backupSetPasswordTitle": "Set backup password",
+  "backupCreatePasswordMessage": "This password encrypts your backup. If you lose it, the backup cannot be recovered.",
+  "backupCreateFailed": "Backup failed: {error}",
+  "@backupCreateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupCreated": "Backup created: {itemsCount} items",
+  "@backupCreated": {
+    "placeholders": {
+      "itemsCount": {
+        "type": "int"
+      }
+    }
+  },
+  "backupShareFailed": "Share failed: {error}",
+  "@backupShareFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupDeleteTitle": "Delete backup?",
+  "backupDeleted": "Backup deleted",
+  "backupDeleteFailed": "Delete failed: {error}",
+  "@backupDeleteFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupConfirmInspectReason": "Confirm to inspect this backup",
+  "backupReadFailed": "Could not read backup: {error}",
+  "@backupReadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupConfirmRestoreReason": "Confirm to restore a backup",
+  "backupReplaceAllDataTitle": "Replace all data?",
+  "backupReplaceAllDataMessage": "This replaces ALL current data with the backup. A safety backup of your current data is created first. The app will apply the restore on the next launch.",
+  "backupReplaceAction": "Replace",
+  "backupRestoreFailed": "Restore failed: {error}",
+  "@backupRestoreFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupRestartRequiredTitle": "Restart required",
+  "backupRestartRequiredMessage": "The backup will be applied next time you open HomeVault. Please close and reopen the app.",
+  "backupMergeFailed": "Merge failed: {error}",
+  "@backupMergeFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportCompleteTitle": "Import complete",
+  "backupImportCompleteSummary": "Items imported: {itemsImported}\nHomes: {homesImported}  Rooms: {roomsImported}\nDuplicates skipped: {duplicatesSkipped}\nDuplicates replaced: {duplicatesReplaced}\nPhotos: {photosRestored}  Attachments: {attachmentsRestored}{warningsCount, plural, =0{} one{\n\n1 warning.} other{\n\n{warningsCount} warnings.}}",
+  "@backupImportCompleteSummary": {
+    "placeholders": {
+      "itemsImported": {
+        "type": "int"
+      },
+      "homesImported": {
+        "type": "int"
+      },
+      "roomsImported": {
+        "type": "int"
+      },
+      "duplicatesSkipped": {
+        "type": "int"
+      },
+      "duplicatesReplaced": {
+        "type": "int"
+      },
+      "photosRestored": {
+        "type": "int"
+      },
+      "attachmentsRestored": {
+        "type": "int"
+      },
+      "warningsCount": {
+        "type": "int"
+      }
+    }
+  },
+  "backupEnterPasswordTitle": "Enter backup password",
+  "backupEnterPasswordMessage": "Enter the password used to create this backup.",
+  "backupChooseImportModeTitle": "How should this backup be applied?",
+  "backupReplaceAllData": "Replace all data",
+  "backupReplaceAllDataSubtitle": "Wipe current data and restore the backup",
+  "backupMergeIntoCurrentData": "Merge into current data",
+  "backupMergeIntoCurrentDataSubtitle": "Add new records, handle duplicates",
+  "backupChooseDuplicateStrategyTitle": "When an item already exists…",
+  "backupSkipDuplicatesSafest": "Skip duplicates (safest)",
+  "backupKeepBoth": "Keep both",
+  "backupReplaceWithImported": "Replace with imported",
+  "backupReplaceWithImportedSubtitle": "Overwrites existing items",
+  "backupKeepMostRecentlyUpdated": "Keep most recently updated",
+  "backupDetailsTitle": "Backup details",
+  "backupTypeLabel": "Type",
+  "backupCreatedLabel": "Created",
+  "backupSchemaVersionLabel": "Schema version",
+  "backupHomesLabel": "Homes",
+  "backupRoomsLabel": "Rooms",
+  "backupItemsLabel": "Items",
+  "backupPhotosLabel": "Photos",
+  "backupAttachmentsLabel": "Attachments",
+  "backupEncryptionLabel": "Encryption",
+  "backupAutomaticBackupsTitle": "Automatic backups",
+  "backupStatusSection": "Status",
+  "backupStatusError": "Status error: {error}",
+  "@backupStatusError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupKeyError": "Key error: {error}",
+  "@backupKeyError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupSecureBackupKeySection": "Secure backup key",
+  "backupBackgroundBackupsSection": "Background backups",
+  "backupSettingsError": "Settings error: {error}",
+  "@backupSettingsError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupTestSection": "Test",
+  "backupRunTestNow": "Run test backup now",
+  "backupTestNowSubtitle": "Creates an encrypted snapshot using the stored key",
+  "backupHowThisWorks": "How this works",
+  "backupAutomaticIntro": "HomeVault never stores your backup password. To run backups automatically, it stores an encrypted KEY derived from your password, protected by the Android Keystore. You can remove it at any time. This is for personal/family convenience, not high-security use.",
+  "backupLastAutomaticBackup": "Last automatic backup",
+  "backupLastAutomaticSync": "Last automatic sync",
+  "backupLastAttempt": "Last attempt",
+  "backupOutcomeSuccess": "Success",
+  "backupOutcomeSkipped": "Skipped",
+  "backupOutcomeFailed": "Failed",
+  "backupLastAttemptValue": "{when} · {outcome}",
+  "@backupLastAttemptValue": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      },
+      "outcome": {
+        "type": "String"
+      }
+    }
+  },
+  "backupKeyStoredBackgroundEnabled": "Secure key stored · background enabled",
+  "backupKeyStoredForegroundOnly": "Secure key stored · foreground only",
+  "backupKeyTitle": "Backup key",
+  "backupSinceDate": "since\n{date}",
+  "@backupSinceDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "backupReplaceStoredKey": "Replace stored backup key",
+  "backupStoreKey": "Store backup key",
+  "backupKeyRequiresPin": "Requires PIN/biometric · password not stored",
+  "backupRemoveStoredKey": "Remove stored backup key",
+  "backupRemoveStoredKeySubtitle": "Stops automatic backups; keeps your data",
+  "backupAllowBackgroundKeyUse": "Allow background use of the key",
+  "backupAllowBackgroundKeyUseSubtitle": "Let scheduled backups use the stored key while the app is closed",
+  "backupScheduledBackground": "Scheduled background backups",
+  "backupScheduledBackgroundInterval": "About every {hours}h when conditions allow",
+  "@backupScheduledBackgroundInterval": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "backupRequiresBackgroundEnabledKey": "Requires a background-enabled key above",
+  "backupWifiOnly": "Wi-Fi (unmetered) only",
+  "backupOnlyWhileCharging": "Only while charging",
+  "backupAutoUploadDrivePublisher": "Auto-upload to Google Drive (publisher)",
+  "backupAutoUploadDrivePublisherSubtitle": "Uploads on the next foreground sync; background upload is best-effort",
+  "backupPasswordExplainer": "App PIN vs backup password: the app PIN unlocks HomeVault on this device. The backup password encrypts your .hvbackup files and is required to restore them. They are different secrets. HomeVault stores only a salted hash of your PIN and an encrypted key derived from your backup password — never the password itself.",
+  "backupRestoreTitle": "Backup & restore",
+  "backupCreateSection": "Create backup",
+  "backupCreateIntro": "Backups are encrypted with a password you choose. Keep it safe — it cannot be recovered.",
+  "backupFullBackup": "Full backup",
+  "backupLightDataOnly": "Light (data only)",
+  "backupRestoreFromFile": "Restore from file",
+  "backupRestoreFromFileSubtitle": "Import a .hvbackup file from your device",
+  "backupAutomaticBackupsInSessionSection": "Automatic backups (in-session)",
+  "backupSyncSection": "Sync",
+  "backupHistorySection": "Backup history",
+  "backupHistoryError": "History error: {error}",
+  "@backupHistoryError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupNoBackupsYet": "No backups yet.",
+  "backupAutomaticSnapshots": "Automatic snapshots",
+  "backupAutomaticSnapshotsSubtitle": "Runs while the app is open and a password is set this session",
+  "backupSnapshotsToKeep": "Snapshots to keep",
+  "backupSnapshotsMostRecent": "{count} most recent",
+  "@backupSnapshotsMostRecent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupInSessionSnapshotsNote": "In-session snapshots run only while the app is open and a password is set this session. For backups that run while the app is closed, store a backup key under \"Automatic backups\".",
+  "backupAutomaticBackupsSubtitle": "Secure key, background scheduling and status",
+  "backupRecordSizeSuffix": " · {size} MB",
+  "@backupRecordSizeSuffix": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "backupRecordSubtitle": "{type} · {date}{sizeSuffix}",
+  "@backupRecordSubtitle": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "sizeSuffix": {
+        "type": "String"
+      }
+    }
+  },
+  "backupRestoreAction": "Restore",
+  "backupInspectAction": "Inspect",
+  "backupPasswordMinLengthError": "Use at least 6 characters.",
+  "backupPasswordsDoNotMatch": "Passwords do not match.",
+  "backupPasswordLabel": "Password",
+  "backupRepeatPasswordLabel": "Repeat password",
+  "backupTypeFull": "Full",
+  "backupTypeLight": "Light",
+  "dashboardMetricHomes": "Homes",
+  "dashboardMetricRooms": "Rooms",
+  "dashboardMetricItems": "Items",
+  "dashboardMetricEstimatedValue": "Est. value",
+  "dashboardMetricPhotos": "Photos",
+  "dashboardMetricWithAttachment": "With attachment",
+  "dashboardMetricNoPhotos": "No photos",
+  "dashboardMetricNoAttachment": "No attachment",
+  "dashboardWarrantyExpiringSoon": "Warranty expiring soon ({count})",
+  "@dashboardWarrantyExpiringSoon": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardNoWarrantiesExpiring": "No warranties expiring in 30 days",
+  "dashboardValueByHome": "Value by home",
+  "dashboardNoItemsYet": "No items yet",
+  "dashboardTopRoomsByValue": "Top rooms by value",
+  "dashboardTopCategories": "Top categories",
+  "dashboardItemsByCondition": "Items by condition",
+  "dashboardRecentlyAdded": "Recently added",
+  "dashboardNothingYet": "Nothing yet",
+  "dashboardRecentlyUpdated": "Recently updated",
+  "dashboardItemsWithoutBarcode": "Items without barcode ({count})",
+  "@dashboardItemsWithoutBarcode": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardAllItemsHaveBarcode": "All items have a barcode",
+  "dashboardOpenSearchReviewBarcode": "Open Search to review items by barcode",
+  "homesTitle": "Homes",
+  "homesNewHome": "New home",
+  "homesEmptyTitle": "No homes yet",
+  "homesEmptyMessage": "Create your first home or inventory to get started.",
+  "homesDetailTitle": "Home",
+  "homesExportToExcel": "Export to Excel",
+  "homesNewRoom": "New room",
+  "homesNotFound": "Home not found",
+  "homesRooms": "Rooms",
+  "homesNoRoomsYet": "No rooms yet",
+  "homesNoRoomsMessage": "Add rooms such as Kitchen, Bedroom, Garage.",
+  "homesFloorLabel": "Floor: {floor}",
+  "@homesFloorLabel": {
+    "placeholders": {
+      "floor": {
+        "type": "String"
+      }
+    }
+  },
+  "homesDeleteConfirm": "Delete {name}?",
+  "@homesDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homesDeleteSoftDeleteMessage": "This can be restored later (soft delete).",
+  "homesDetailDeleteSubject": "home",
+  "homesEditHome": "Edit home",
+  "homesNameLabel": "Name *",
+  "homesNameRequired": "Name is required",
+  "homesDescriptionLabel": "Description",
+  "homesAddressLabel": "Address",
+  "homesIconLabel": "Icon (emoji or name, optional)",
+  "homesSaveChanges": "Save changes",
+  "homesCreateHome": "Create home",
+  "itemsDetailTitle": "Item",
+  "itemsNewTitle": "New item",
+  "itemsEditTitle": "Edit item",
+  "itemsNotFound": "Item not found",
+  "itemsItemTarget": "item",
+  "itemsPhotoTarget": "photo",
+  "itemsAttachmentTarget": "attachment",
+  "itemsDeleteTargetTitle": "Delete {target}?",
+  "@itemsDeleteTargetTitle": {
+    "placeholders": {
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "itemsDeleteSoftDeleteMessage": "This can be restored later (soft delete).",
+  "itemsQrTitle": "Item QR",
+  "itemsFieldsTitle": "Item fields",
+  "itemsQuantityLabel": "Quantity",
+  "itemsConditionLabel": "Condition",
+  "itemsBrandLabel": "Brand",
+  "itemsModelLabel": "Model",
+  "itemsSerialNumberLabel": "Serial number",
+  "itemsBarcodeLabel": "Barcode",
+  "itemsPurchaseDateLabel": "Purchase date",
+  "itemsPurchasePriceLabel": "Purchase price",
+  "itemsEstimatedValueLabel": "Estimated value",
+  "itemsTotalEstimatedLabel": "Total estimated",
+  "itemsWarrantyUntilLabel": "Warranty until",
+  "itemsNotesLabel": "Notes",
+  "itemsQrValueLabel": "QR value",
+  "itemsCustomFieldsTitle": "Custom fields",
+  "itemsHomeAndRoomRequired": "Home and room are required.",
+  "itemsNameRequiredLabel": "Name *",
+  "itemsNameRequiredError": "Name is required",
+  "itemsHomeRequiredLabel": "Home *",
+  "itemsRoomRequiredLabel": "Room *",
+  "itemsCategoryLabel": "Category",
+  "itemsSubcategoryLabel": "Subcategory",
+  "itemsDescriptionLabel": "Description",
+  "itemsMoreDetailsTitle": "More details",
+  "itemsScanBarcodeTooltip": "Scan barcode",
+  "itemsUnspecified": "Unspecified",
+  "itemsSaveChanges": "Save changes",
+  "itemsCreateItem": "Create item",
+  "itemsPickDate": "Pick",
+  "itemsAttachmentTitle": "Attachment",
+  "itemsReplaceAttachment": "Replace",
+  "itemsNoAttachment": "No attachment",
+  "itemsCouldNotSaveAttachment": "Could not save attachment: {error}",
+  "@itemsCouldNotSaveAttachment": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "itemsFileNoLongerExists": "File no longer exists.",
+  "itemsCouldNotOpenFile": "Could not open file: {error}",
+  "@itemsCouldNotOpenFile": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "itemsCouldNotRemove": "Could not remove: {error}",
+  "@itemsCouldNotRemove": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "itemsPhotosCount": "Photos ({count}/{max})",
+  "@itemsPhotosCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsAddPhoto": "Add photo",
+  "itemsTakePhoto": "Take photo",
+  "itemsChooseFromGallery": "Choose from gallery",
+  "itemsCouldNotAddPhoto": "Could not add photo: {error}",
+  "@itemsCouldNotAddPhoto": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "itemsNoPhotosYet": "No photos yet",
+  "materialFieldLabel": "Material",
+  "materialMetal": "Metal",
+  "materialWood": "Wood",
+  "materialPlastic": "Plastic",
+  "materialRubber": "Rubber",
+  "materialGlass": "Glass",
+  "materialCeramic": "Ceramic",
+  "materialFabric": "Fabric",
+  "materialLeather": "Leather",
+  "materialPaper": "Paper",
+  "materialStone": "Stone",
+  "materialConcrete": "Concrete",
+  "materialComposite": "Composite",
+  "materialOther": "Other",
+  "exportTitle": "Export to Excel",
+  "exportNoHomesTitle": "No homes to export",
+  "exportNoHomesMessage": "Create a home first.",
+  "exportChooseHomeDescription": "Choose a home to export. One .xlsx file is generated with a Summary sheet and one sheet per room.",
+  "exportConfirmReason": "Confirm to export your data",
+  "exportFailed": "Export failed: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "exportComplete": "Export complete",
+  "exportOpenFile": "Open file",
+  "exportOpenFailed": "Could not open file: {message}",
+  "@exportOpenFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "exportShareFile": "Share file",
+  "onboardingWelcomeTitle": "Welcome to HomeVault",
+  "onboardingWelcomeBody": "A private, offline-first inventory for your home and family belongings. Your data stays on your device.",
+  "onboardingOrganiseTitle": "Organise your belongings",
+  "onboardingOrganiseBody": "Create homes and rooms, then add items with photos, values and custom details.",
+  "onboardingLockTitle": "Lock it down",
+  "onboardingLockBody": "Optionally protect the app with a PIN and biometric unlock. Set this up later in Settings → Security.",
+  "onboardingBackupsTitle": "Encrypted backups",
+  "onboardingBackupsBody": "Create password-protected backups. HomeVault encrypts them on-device — your password is never stored.",
+  "onboardingDriveTitle": "Optional Google Drive sync",
+  "onboardingDriveBody": "Keep encrypted backups in your own Google Drive. Entirely optional — connect it from Settings whenever you like.",
+  "onboardingGetStarted": "Get started",
+  "scannerBarcodeTitle": "Scan barcode",
+  "scannerQrTitle": "Scan QR code",
+  "scannerToggleTorch": "Toggle torch",
+  "scannerSwitchCamera": "Switch camera",
+  "scannerPointAtBarcode": "Point the camera at a barcode",
+  "scannerPointAtHomeVaultQr": "Point the camera at a HomeVault QR code",
+  "scannerUnsupportedQr": "Unsupported QR code.",
+  "scannerItemNotFound": "Item not found in this local database.",
+  "scannerRoomNotFound": "Room not found in this local database.",
+  "scannerCameraPermissionRequired": "Camera permission is required to scan codes. Enable it in system settings.",
+  "scannerCameraCouldNotStart": "Camera could not be started.",
+  "qrShareFailed": "Could not share QR: {error}",
+  "@qrShareFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "searchScanQr": "Scan QR",
+  "searchByBarcode": "Search by barcode",
+  "searchHint": "Search name, brand, serial, notes…",
+  "searchHomeFilter": "Home",
+  "searchAllHomes": "All homes",
+  "searchCategoryFilter": "Category",
+  "searchAllCategories": "All categories",
+  "searchConditionFilter": "Condition",
+  "searchAnyCondition": "Any condition",
+  "searchConditionNew": "New",
+  "searchConditionGood": "Good",
+  "searchConditionUsed": "Used",
+  "searchConditionNeedsRepair": "Needs repair",
+  "searchConditionDamaged": "Damaged",
+  "searchConditionUnknown": "Unknown",
+  "searchSortFilter": "Sort",
+  "searchSortRecentlyUpdated": "Recently updated",
+  "searchSortNameAz": "Name A-Z",
+  "searchSortCategory": "Category",
+  "searchSortEstimatedValue": "Estimated value",
+  "searchNoItemsFound": "No items found",
+  "searchTryChangingSearchFilters": "Try changing the search or filters.",
+  "aboutTitle": "About HomeVault",
+  "aboutVersion": "Version {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutSummary": "HomeVault helps you keep track of everything you own. Catalogue your belongings room by room — with photos, values, documents and custom details — so you always know what you have, what it is worth and where it is. It is ideal for home inventories, insurance records, moving house, or simply staying organised. HomeVault works completely offline: there is no account to create and no server, so your information stays private on your device.",
+  "aboutAuthorTitle": "About the author",
+  "aboutAuthorText": "HomeVault was created by Rui Casaca, who designed and built the app to make personal and family inventory management simple, private and secure.",
+  "aboutPrivacyTitle": "Your privacy",
+  "aboutPrivacyLocalStorage": "All inventory, photos and attachments are stored locally in an on-device database.",
+  "aboutPrivacyNoTracking": "No analytics, no ads, no tracking, no third-party servers.",
+  "aboutPrivacyEncryptedBackups": "Backups are encrypted (AES-GCM) on your device before they are ever written or uploaded.",
+  "aboutPrivacyDriveSync": "Optional Google Drive sync stores only ENCRYPTED backup files in your own Google Drive. They cannot be read without your backup password.",
+  "aboutPrivacyPasswordNeverStored": "Your backup password is never stored. Only an encrypted key, protected by the Android Keystore, is kept so automatic backups can run.",
+  "aboutPrivacyUninstall": "Uninstalling the app removes its local data and the stored key. Your existing backup files are not deleted.",
+  "aboutSecurityTitle": "Security",
+  "aboutSecurityAppLock": "Optional app lock with PIN and biometric unlock.",
+  "aboutSecurityEncryptedBackups": "Encrypted backups with a password only you know.",
+  "aboutSecurityNoPasswordLogs": "HomeVault never logs passwords or encryption keys.",
+  "aboutTechnicalDetails": "Technical details",
+  "aboutAppVersionLabel": "App version",
+  "aboutDatabaseLabel": "Database",
+  "aboutDatabaseValue": "Local SQLite (Drift)",
+  "aboutSchemaVersionLabel": "Schema version",
+  "aboutBackupFormatLabel": "Backup format",
+  "aboutBackupFormatVersion": "v{version}",
+  "@aboutBackupFormatVersion": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "aboutDocsNote": "Have a question or feedback? HomeVault is designed to be simple and self-explanatory, and your data always stays with you.",
+  "sharedConfirmDeleteTitle": "Delete {label}?",
+  "@sharedConfirmDeleteTitle": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedSoftDeleteBody": "This can be restored later (soft delete).",
+  "sharedColor": "Color",
+  "roomsTitle": "Room",
+  "roomsQrTooltip": "Room QR",
+  "roomsNewItem": "New item",
+  "roomsNotFound": "Room not found",
+  "roomsItemsTitle": "Items",
+  "roomsNoItemsYet": "No items yet",
+  "roomsNoItemsMessage": "Add items stored in this room.",
+  "roomsDeleteRoomTitle": "Delete room?",
+  "roomsSoftDeleteMessage": "This can be restored later (soft delete).",
+  "roomsEditTitle": "Edit room",
+  "roomsNewTitle": "New room",
+  "roomsNameLabel": "Name *",
+  "roomsNameRequired": "Name is required",
+  "roomsDescriptionLabel": "Description",
+  "roomsFloorLabel": "Floor",
+  "roomsIconLabel": "Icon (emoji or name, optional)",
+  "roomsCreateRoom": "Create room",
+  "categoriesTitle": "Categories",
+  "categoriesNewCategory": "New category",
+  "categoriesEmpty": "No categories",
+  "categoriesDefault": "Default",
+  "categoriesDetailTitle": "Category",
+  "categoriesNewSubcategory": "New subcategory",
+  "categoriesNotFound": "Category not found",
+  "categoriesCustomFieldsTitle": "Custom fields",
+  "categoriesCustomFieldsSubtitle": "Fields applied to items in this category",
+  "categoriesCategoryFieldsTitle": "Category fields",
+  "categoriesSubcategoriesTitle": "Subcategories",
+  "categoriesEmptySubcategories": "No subcategories",
+  "categoriesSubcategoryFieldsTitle": "Subcategory fields",
+  "categoriesDeleteCategoryTitle": "Delete category?",
+  "categoriesDeleteSubcategoryTitle": "Delete subcategory?",
+  "categoriesSoftDeleteMessage": "This can be restored later (soft delete).",
+  "categoriesEditCategoryTitle": "Edit category",
+  "categoriesNewCategoryTitle": "New category",
+  "categoriesNameLabel": "Name *",
+  "categoriesNameRequired": "Name is required",
+  "categoriesIconLabel": "Icon (emoji or name, optional)",
+  "categoriesCreateCategory": "Create category",
+  "categoriesEditSubcategoryTitle": "Edit subcategory",
+  "categoriesNewSubcategoryTitle": "New subcategory",
+  "categoriesCreateSubcategory": "Create subcategory",
+  "customFieldsNewField": "New field",
+  "customFieldsEmptyTitle": "No custom fields",
+  "customFieldsEmptyMessage": "Add fields specific to this scope.",
+  "customFieldsDeleteFieldTitle": "Delete field?",
+  "customFieldsSoftDeleteMessage": "This can be restored later (soft delete).",
+  "customFieldsEditFieldTitle": "Edit field",
+  "customFieldsNewFieldTitle": "New field",
+  "customFieldsNameLabel": "Name *",
+  "customFieldsNameRequired": "Name is required",
+  "customFieldsTypeLabel": "Field type",
+  "customFieldsOptionsLabel": "Options (comma separated)",
+  "customFieldsOptionsHint": "e.g. Small, Medium, Large",
+  "customFieldsDefaultValueLabel": "Default value",
+  "customFieldsSortOrderLabel": "Sort order",
+  "customFieldsRequiredSwitch": "Required",
+  "customFieldsCreateField": "Create field",
+  "customFieldsPickDate": "Pick",
+  "customFieldsRequiredTypeSubtitle": "{fieldType} · required",
+  "@customFieldsRequiredTypeSubtitle": {
+    "placeholders": {
+      "fieldType": {
+        "type": "String",
+        "example": "Text"
+      }
+    }
+  },
+  "customFieldsRequiredFieldLabel": "{fieldName} *",
+  "@customFieldsRequiredFieldLabel": {
+    "placeholders": {
+      "fieldName": {
+        "type": "String",
+        "example": "Serial number"
+      }
+    }
+  },
+  "customFieldsRequiredError": "{fieldName} is required",
+  "@customFieldsRequiredError": {
+    "placeholders": {
+      "fieldName": {
+        "type": "String",
+        "example": "Serial number"
+      }
+    }
+  },
+  "securityUnlock": "Unlock",
+  "securityTooManyAttempts": "Too many attempts. Try again in {seconds}s.",
+  "@securityTooManyAttempts": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "securityIncorrectPin": "Incorrect PIN. {remaining}",
+  "@securityIncorrectPin": {
+    "placeholders": {
+      "remaining": {
+        "type": "String"
+      }
+    }
+  },
+  "securityAttemptsLeft": "{count, plural, =1{1 attempt left.} other{{count} attempts left.}}",
+  "@securityAttemptsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "securityBiometricUnlockUnavailable": "Biometric unlock is unavailable. Use your PIN.",
+  "securityBiometricLockedOut": "Biometric locked out. Please use your PIN instead.",
+  "securityEnterPinToUnlock": "Enter your PIN to unlock",
+  "securityForgotPin": "Forgot PIN?",
+  "securityConfirmBackupRestore": "Confirm to continue with backup & restore",
+  "securityConfirmExportData": "Confirm to export your data",
+  "securityConfirmChangeSecuritySettings": "Confirm to change security settings",
+  "securityEnterPin": "Enter PIN",
+  "securityConfirmIdentity": "Confirm your identity",
+  "securityResetAppLockQuestion": "Reset app lock?",
+  "securityResetAppLockBody": "This turns off the app lock and removes your PIN and biometric unlock. Your homes, items, photos and backups are NOT deleted.\n\nYour backup password is separate and is not affected.\n\nHomeVault security is meant for personal/family privacy, so this recovery option is intentionally available.",
+  "securityResetAppLock": "Reset app lock",
+  "securityAppLockReset": "App lock has been reset.",
+  "securityConfirmOpenSecuritySettings": "Confirm to open Security settings",
+  "securitySetPin": "Set PIN",
+  "securityChooseDigitPin": "Choose a {min}-{max} digit PIN",
+  "@securityChooseDigitPin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "securityPinFormatError": "PIN must be {min}-{max} digits.",
+  "@securityPinFormatError": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "securityConfirmPin": "Confirm PIN",
+  "securityReenterPin": "Re-enter your PIN",
+  "securityPinsDoNotMatch": "PINs do not match. Try again.",
+  "securityPinUpdated": "PIN updated.",
+  "securityConfirmTurnOffAppLock": "Confirm to turn off app lock",
+  "securityConfirmCurrentPinChange": "Confirm your current PIN to change it",
+  "securityBiometricsUnavailableDevice": "Biometrics are not available on this device.",
+  "securityConfirmEnableBiometricUnlock": "Confirm to enable biometric unlock",
+  "securityBiometricVerificationFailed": "Biometric verification failed.",
+  "securityTitle": "Security",
+  "securityAppLock": "App lock",
+  "securityEnableAppLock": "Enable app lock",
+  "securityEnableAppLockDescription": "Require a PIN (and optional biometric) to open HomeVault.",
+  "securityChangePin": "Change PIN",
+  "securityRemovePinAppLock": "Remove PIN & app lock",
+  "securityBiometricUnlock": "Biometric unlock",
+  "securityAutoLock": "Auto-lock",
+  "securityLockOnAppStart": "Lock on app start",
+  "securityLockWhenSentBackground": "Lock when sent to background",
+  "securityLockWhenSentBackgroundDescription": "Locks after the auto-lock time while in the background.",
+  "securityRequireUnlockFor": "Require unlock for",
+  "securityBackupRestore": "Backup & restore",
+  "securityExport": "Export",
+  "securityOpeningSecuritySettings": "Opening Security settings",
+  "securityBackupPassword": "Backup password",
+  "securityBackupPasswordInfo": "Your app PIN and your backup password are different things.\n\n• The PIN unlocks the app on this device.\n• The backup password encrypts your .hvbackup files.\n\nHomeVault does not store your backup password. Automatic encrypted backups can only run while the backup password is available during the current app session. A future secure-key option may allow background backups using Android secure storage.",
+  "securityPrivacyInfo": "HomeVault security is meant for personal and family privacy, not high-security enterprise use. If you forget your PIN you can reset the app lock from the lock screen — your inventory data is never deleted. Keep your backup passwords somewhere safe.",
+  "securityBiometricNotSupported": "Not supported on this device.",
+  "securityNoBiometricsEnrolled": "No biometrics enrolled. Add a fingerprint/face in device settings.",
+  "securityBiometricUnlockDescription": "Use your fingerprint or face to unlock, with PIN as fallback.",
+  "securityStatus": "Security status",
+  "securityPinConfigured": "PIN configured",
+  "securityBiometrics": "Biometrics",
+  "securityUnavailable": "Unavailable",
+  "securityEnabled": "Enabled",
+  "securityAvailable": "Available",
+  "securityAutoLockTimeout": "Auto-lock timeout",
+  "securityImmediately": "Immediately",
+  "securitySeconds": "{count, plural, =1{1 second} other{{count} seconds}}",
+  "@securitySeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "securityMinutes": "{count, plural, =1{1 minute} other{{count} minutes}}",
+  "@securityMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "driveConnectedAs": "Connected as {email}",
+  "@driveConnectedAs": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "driveDisconnectTitle": "Disconnect Google Drive?",
+  "driveDisconnectMessage": "HomeVault will sign out of this Google account. Your local data and the encrypted files already on Drive are not affected.",
+  "driveDisconnect": "Disconnect",
+  "driveDisconnected": "Disconnected",
+  "driveFolderIdNotFound": "Could not find a folder ID in that text. Paste the folder link or just the ID.",
+  "driveConfigureFolderFirst": "Configure a folder first.",
+  "driveFolderAccessVerified": "Folder access verified",
+  "driveMakePublisherTitle": "Make this device the publisher?",
+  "driveMakePublisherMessage": "Only one device should publish the official backup at a time. Other devices can still download and import the latest backup.",
+  "driveMakePublisher": "Make publisher",
+  "driveConfirmUploadBackup": "Confirm to upload a backup to Drive",
+  "driveBackupPasswordTitle": "Backup password",
+  "driveBackupPasswordUploadMessage": "This password encrypts the backup before it is uploaded. HomeVault does not store it.",
+  "driveUploadedFile": "Uploaded {fileName}",
+  "@driveUploadedFile": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "driveFileIdCopied": "File ID copied",
+  "driveDiagnosticsCopied": "Diagnostics copied",
+  "driveDiagnosticsShareSubject": "HomeVault Drive diagnostics",
+  "driveShareFailed": "Share failed: {error}",
+  "@driveShareFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "driveDeleteRemoteFileTitle": "Delete remote file?",
+  "driveDeleteOfficialBackupMessage": "This is the latest official backup. Deleting it from Drive cannot be undone. Other devices will no longer be able to download it.\n\n{fileName}",
+  "@driveDeleteOfficialBackupMessage": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "driveDeleteRemoteBackupMessage": "This permanently deletes the file from Google Drive.\n\n{fileName}",
+  "@driveDeleteRemoteBackupMessage": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "driveDeletedFromDrive": "Deleted from Drive",
+  "driveGoogleDriveFolderTitle": "Google Drive folder",
+  "driveFolderPromptMessage": "Paste a Drive folder link or its ID. From the folder URL, you can copy the whole address — HomeVault will extract the ID for you.",
+  "driveFolderLinkOrIdLabel": "Folder link or ID",
+  "driveConfirmRebuildManifest": "Confirm to rebuild the remote manifest",
+  "driveRebuildRemoteManifestTitle": "Rebuild remote manifest?",
+  "driveRebuildRemoteManifestMessage": "This writes a new manifest that points to:\n\n{fileName}\n\nNo backup is decrypted. The latest-backup time will be approximate. Use this only if the manifest is missing or corrupted.",
+  "@driveRebuildRemoteManifestMessage": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "driveRebuild": "Rebuild",
+  "driveRemoteManifestRebuilt": "Remote manifest rebuilt",
+  "driveClearedDriveError": "Cleared Drive error",
+  "driveClearedCachedManifest": "Cleared cached manifest",
+  "driveOperationRunningTryAgain": "A Drive operation is running. Try again shortly.",
+  "driveResetConfigurationTitle": "Reset Drive configuration?",
+  "driveResetConfigurationMessage": "This signs out of Google Drive and clears the local Drive settings (account, folder, cached state) on THIS device.\n\nIt does NOT delete any files on Google Drive and does NOT delete your local inventory data.",
+  "driveReset": "Reset",
+  "driveConfigurationReset": "Drive configuration reset",
+  "driveDiagnosticsTitle": "Drive diagnostics",
+  "driveStatusSection": "Status",
+  "driveCopy": "Copy",
+  "driveMaintenanceSection": "Maintenance",
+  "driveClearDriveErrorTitle": "Clear Drive error",
+  "driveClearDriveErrorSubtitle": "Dismiss the last stored error message",
+  "driveClearCachedManifestTitle": "Clear cached manifest",
+  "driveClearCachedManifestSubtitle": "Forces a fresh read from Drive",
+  "driveResetConfigurationTileTitle": "Reset Drive configuration",
+  "driveResetConfigurationTileSubtitle": "Sign out and clear local Drive settings. Keeps remote files and local data.",
+  "driveReadinessChecklistSection": "Readiness checklist",
+  "driveChecklistLocalInventory": "Local inventory: homes, rooms and items created",
+  "driveChecklistPhotosAttachments": "Photos and attachments added to a few items",
+  "driveChecklistEncryptedBackup": "Encrypted backup created and inspected",
+  "driveChecklistBackupRestore": "Backup restore (replace and merge) tested",
+  "driveChecklistAppLock": "App lock with PIN and biometric verified",
+  "driveChecklistDriveConnected": "Google Drive connected and folder verified",
+  "driveChecklistPublishedDownloaded": "Backup published, then downloaded/restored on another device",
+  "driveChecklistConflictRetention": "Two-device conflict and snapshot retention checked",
+  "driveChecklistOfflineCases": "Offline, wrong-password and invalid-folder cases handled",
+  "driveBeforeSharingWithFamily": "Before sharing with family",
+  "driveSeeDocsFolder": "See the docs/ folder for full setup and test guides.",
+  "driveGoogleDriveTitle": "Google Drive",
+  "driveDiagnosticsTooltip": "Diagnostics",
+  "driveAccountSection": "Account",
+  "driveConnected": "Connected",
+  "driveNotConnected": "Not connected",
+  "driveSignInToUseSync": "Sign in to use Google Drive sync",
+  "driveConnectGoogleDrive": "Connect Google Drive",
+  "driveFolderVerifiedAt": "Verified · {date}",
+  "@driveFolderVerifiedAt": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "driveFolderConfiguredNotVerified": "Configured (not verified)",
+  "driveFolderSection": "Drive folder",
+  "driveHomeVaultFolder": "HomeVault folder",
+  "driveFolderSubtitleWithId": "{status}\nID: {folderId}",
+  "@driveFolderSubtitleWithId": {
+    "placeholders": {
+      "status": {},
+      "folderId": {}
+    }
+  },
+  "driveEnterFolderId": "Enter folder ID",
+  "driveUseHomeVaultFolder": "Use HomeVault folder",
+  "driveVerifyAccess": "Verify access",
+  "drivePublisherDeviceSection": "Publisher device",
+  "driveThisDeviceCanPublish": "This device can publish to Drive",
+  "driveOnlyOnePublisher": "Only one device should publish the official backup at a time.",
+  "driveSyncSection": "Sync",
+  "driveCouldNotReadRemoteState": "Could not read remote state",
+  "driveLastError": "Last error: {error}",
+  "@driveLastError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "driveFolderNotConfigured": "Folder not configured",
+  "driveFolderNotVerified": "Folder not verified",
+  "driveStatusUpToDate": "Up to date",
+  "drivePendingLocalChanges": "Pending local changes",
+  "driveRemoteBackupNewer": "Remote backup is newer",
+  "driveLocalDataNewer": "Local data is newer",
+  "driveRemoteManifestInvalidTitle": "Remote manifest is invalid",
+  "driveInvalidManifestMessage": "{reason} You can rebuild it from one of the backup files below.",
+  "@driveInvalidManifestMessage": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "driveNoManifestTitle": "No manifest in this folder",
+  "driveNoManifestMessage": "This folder contains HomeVault backups but no manifest. You can rebuild one from a backup file below.",
+  "driveNoOfficialBackupYet": "No official backup on Drive yet",
+  "driveLatestBackupAt": "Latest backup {date}",
+  "@driveLatestBackupAt": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "driveLatestBackupWithPublisher": "Latest backup {date}\nPublisher: {publisher}",
+  "@driveLatestBackupWithPublisher": {
+    "placeholders": {
+      "date": {},
+      "publisher": {}
+    }
+  },
+  "driveRemoteNewerHint": "The remote backup is newer than your last upload. Restore it, or publish anyway to take over as the publisher.",
+  "driveUploadBackup": "Upload backup",
+  "driveRestoreLatest": "Restore latest",
+  "driveNoBackupsFound": "No HomeVault backups found in this folder.",
+  "driveOfficialBackupsGroup": "Official backups",
+  "driveSnapshotsGroup": "Snapshots",
+  "driveManualBackupsGroup": "Manual backups",
+  "driveOtherHomeVaultFilesGroup": "Other HomeVault files",
+  "driveManifestReasonInvalidJson": "The manifest file is not valid JSON.",
+  "driveManifestReasonWrongAppName": "The manifest does not belong to HomeVault.",
+  "driveManifestReasonMissingWorkspaceId": "The manifest is missing its workspace identifier.",
+  "driveRebuildManifest": "Rebuild manifest",
+  "driveChooseLatestOfficialBackup": "Choose the latest official backup",
+  "driveInManifestSuffix": " · in manifest",
+  "driveLatestBadge": "Latest",
+  "driveInspect": "Inspect",
+  "driveRestore": "Restore",
+  "driveCopyFileId": "Copy file ID",
+  "driveDeleteFromDrive": "Delete from Drive",
+  "driveAboutSyncTitle": "About Drive sync",
+  "driveAboutSyncMessage": "Google Drive stores encrypted HomeVault backup files. Your backup password is required to read or restore them, and is separate from your app PIN.\n\nHomeVault does not store your backup password by default. Anyone with access to the Drive folder can see the encrypted files, but cannot read them without the password.",
+  "syncStatusUnavailable": "Sync status unavailable",
+  "syncNow": "Sync now",
+  "syncStatusUpToDate": "Up to date",
+  "syncStatusPendingChanges": "Pending changes",
+  "syncStatusSyncing": "Syncing…",
+  "syncStatusSyncError": "Sync error",
+  "syncStatusManualMode": "Manual mode",
+  "syncLastBackupAt": "Last backup {date}",
+  "@syncLastBackupAt": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "syncChangesSinceLastBackup": "Changes since last backup",
+  "syncLocalOnlyManualSync": "Local-only · manual sync",
+  "syncBackupPasswordTitle": "Backup password",
+  "syncBackupPasswordMessage": "Sync creates an encrypted backup artifact.",
+  "syncArtifactCreated": "Sync artifact created",
+  "syncFailedWithError": "Sync failed: {error}",
+  "@syncFailedWithError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "homesRoomItemCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@homesRoomItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homesExportToPdf": "Export to PDF",
+  "roomsExportToPdf": "Export to PDF",
+  "exportPrintFile": "Print",
+  "pdfDocTitle": "Inventory Report",
+  "pdfGeneratedOn": "Generated on {date}",
+  "@pdfGeneratedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "pdfHomeLabel": "Home",
+  "pdfRoomLabel": "Room",
+  "pdfFloorLabel": "Floor",
+  "pdfSummaryRooms": "Rooms",
+  "pdfSummaryItems": "Items",
+  "pdfSummaryValue": "Estimated value",
+  "pdfColItem": "Item",
+  "pdfColCategory": "Category",
+  "pdfColQty": "Qty",
+  "pdfColCondition": "Condition",
+  "pdfColBrandModel": "Brand / Model",
+  "pdfColValue": "Value",
+  "pdfRoomItemsValue": "{count} item(s) · {value}",
+  "@pdfRoomItemsValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pdfNoItemsInRoom": "No items in this room.",
+  "pdfPageOf": "Page {current} of {total}",
+  "@pdfPageOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfConfidentialFooter": "{app} · Personal inventory · Keep confidential",
+  "@pdfConfidentialFooter": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedIcon": "Icon",
+  "dashboardVehicleReminders": "Vehicle reminders ({count})",
+  "@dashboardVehicleReminders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardNoVehicleReminders": "No vehicle reminders due soon",
+  "vehicleReminderInsurance": "Insurance expiry",
+  "vehicleReminderInspection": "Inspection (IPO) due",
+  "vehicleReminderMaintenance": "Next maintenance",
+  "reminderOverdue": "Overdue {count}d",
+  "@reminderOverdue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderDueToday": "Due today",
+  "reminderDueInDays": "In {count}d",
+  "@reminderDueInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vehicleCategoryName": "Vehicles",
+  "vehicleFieldPlate": "License plate",
+  "vehicleFieldVin": "VIN / Chassis",
+  "vehicleFieldMileage": "Mileage (km)",
+  "vehicleFieldFuel": "Fuel",
+  "vehicleFieldRegistrationDate": "Registration date",
+  "vehicleFieldInsuranceExpiry": "Insurance expiry",
+  "vehicleFieldInspection": "Inspection (IPO) due",
+  "vehicleFieldMaintenance": "Next maintenance",
+  "vehicleFuelPetrol": "Petrol",
+  "vehicleFuelDiesel": "Diesel",
+  "vehicleFuelElectric": "Electric",
+  "vehicleFuelHybrid": "Hybrid",
+  "vehicleFuelHydrogen": "Hydrogen",
+  "vehicleFuelMixture": "Mixture",
+  "vehicleFuelLpg": "LPG",
+  "vehicleFuelOther": "Other",
+  "seedCatFurniture": "Furniture",
+  "seedCatAppliances": "Appliances",
+  "seedCatElectronics": "Electronics",
+  "seedCatTools": "Tools",
+  "seedCatDecoration": "Decoration",
+  "seedCatKitchen": "Kitchen",
+  "seedCatClothing": "Clothing and Textiles",
+  "seedCatDocuments": "Documents",
+  "seedCatGarden": "Garden",
+  "seedCatSports": "Sports Equipment",
+  "seedCatToys": "Toys",
+  "seedCatOther": "Other",
+  "seedSubSofa": "Sofa",
+  "seedSubTable": "Table",
+  "seedSubChair": "Chair",
+  "seedSubBed": "Bed",
+  "seedSubWardrobe": "Wardrobe",
+  "seedSubRefrigerator": "Refrigerator",
+  "seedSubWashingMachine": "Washing Machine",
+  "seedSubDishwasher": "Dishwasher",
+  "seedSubMicrowave": "Microwave",
+  "seedSubCoffeeMachine": "Coffee Machine",
+  "seedSubTelevision": "Television",
+  "seedSubComputer": "Computer",
+  "seedSubRouter": "Router",
+  "seedSubConsole": "Console",
+  "seedSubSpeaker": "Speaker",
+  "seedSubDrill": "Drill",
+  "seedSubScrewdriver": "Screwdriver",
+  "seedSubHammer": "Hammer",
+  "seedSubSaw": "Saw",
+  "seedSubMeasuringTool": "Measuring Tool",
+  "seedSubVehLightPassenger": "Light passenger vehicle",
+  "seedSubVehLightGoods": "Light goods vehicle",
+  "seedSubVehLightMixed": "Light mixed-use vehicle",
+  "seedSubVehMotorcycle": "Motorcycle",
+  "seedSubVehBicycle": "Bicycle",
+  "seedSubVehHeavyGoods": "Heavy goods vehicle",
+  "seedSubVehHeavyPassenger": "Heavy passenger vehicle",
+  "seedSubVehTrailer": "Trailer",
+  "seedSubVehCaravan": "Caravan",
+  "seedSubVehUtilityTrailer": "Utility trailer",
+  "seedSubVehScooter": "Scooter",
+  "seedSubVehQuadricycle": "Quadricycle",
+  "seedSubVehTricycle": "Tricycle",
+  "settingsNotifications": "Notifications",
+  "settingsVehicleNotif": "Vehicle reminder notifications",
+  "settingsVehicleNotifSubtitle": "Notify me about inspection (IPO), insurance and maintenance even when the app is closed",
+  "vehicleNotifChannelName": "Vehicle reminders",
+  "vehicleNotifChannelDescription": "Reminders for vehicle inspection (IPO), insurance and maintenance",
+  "vehicleNotifBodyToday": "Due today ({date})",
+  "@vehicleNotifBodyToday": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "vehicleNotifBodyTomorrow": "Due tomorrow ({date})",
+  "@vehicleNotifBodyTomorrow": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "vehicleNotifBodyInDays": "Due in {days} days ({date})",
+  "@vehicleNotifBodyInDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  }
+}
